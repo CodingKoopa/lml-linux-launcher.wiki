@@ -2,6 +2,8 @@ The [mod launcher launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hi
 - The **mod launcher** is the Windows application used for launching Hit & Run mods.
 - The **mod launcher launcher** is the Bash script detailed in this document used for launching the mod launcher. This is also referred to as "the script" in this document.
 
+However, although this is how things work internally, as far as the end user is concerned, this script *is* the mod launcher. This is done for better integration with the Linux desktop, so that this is less of a Bash script launching Wine, and more of an ordinary application like any other native Linux app.
+
 ## Options
 The mod launcher launcher takes the following arguments:
 
