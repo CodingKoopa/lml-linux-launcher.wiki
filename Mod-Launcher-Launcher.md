@@ -1,4 +1,6 @@
-The [mod launcher launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hit-and-run-mod-launcher-linux-launcher/blob/master/lucas-simpsons-hit-and-run-mod-launcher.sh) (Yes, you read that right.) is a [Bash](https://www.gnu.org/software/bash/) script that launches the mod launcher. To be clear:
+The [mod launcher launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hit-and-run-mod-launcher-linux-launcher/blob/master/lucas-simpsons-hit-and-run-mod-launcher.sh) (Yes, you read that right.) is a [Bash](https://www.gnu.org/software/bash/) script that launches the mod launcher, *Lucas' Simpsons Hit & Run Mod Launcher*. After the script has been [initialized](#first-time-initialization), and any time the script is executed after that, the mod launcher will be started as expected. The first time you use the mod launcher since rebooting will take longer than usual to startup. This is something that happens on Windows too, and is a result of the mod launcher scanning the [mod directory](#mod-directory).
+
+To be clear:
 - The **mod launcher** is the Windows application used for launching Hit & Run mods.
 - The **mod launcher launcher** is the Bash script detailed in this document used for launching the mod launcher. This is also referred to as "the script" in this document.
 
@@ -62,6 +64,3 @@ Wine is initialized. In the case of a forced initialization with <code>-i</code>
 Winetricks is used to install the .NET 3.5 runtime, its Serivce Pack 1, and all dependencies.
 </li>
 </ol>
-
-## After Initialization
-After the first time initialization has finished, and any time the mod launcher launcher is run afterwards, assuming the directory structure is still together, the mod launcher will be launched.
