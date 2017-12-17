@@ -1,0 +1,1 @@
+Although not mandatory, there are some recommended guidelines that a package for *Lucas' Simpsons Hit & Run Mod Launcher Linux Launcher* should follow.
