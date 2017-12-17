@@ -14,7 +14,9 @@ Flag | Description
 -h   | Show a help message and exit.
 -i   | Reinitialize the data directory for the mod launcher, even if it already exists.
 -o   | If initializing, overwrite the Wine prefix with a new one.
--s   | If initializing, overwrite existing symlinks in the original data directory withoutprompting.
+-s   | If initializing, overwrite existing symlinks in the original data directory without prompting.
+
+Additionally, if one or more mods are passed to the script, they will be added to the mod launcher arguments and show up in the mod listing.
 
 ## Working Directory
 During [initialization](#first-time-initialization), the script directs all user files to `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher` in an effort to do things "the Linux way", because `~/.local/share/` is the conventional directory for application specific, user specific data. Another reason for this design choice is to keep everything related to the mod launcher for one user in one place.
