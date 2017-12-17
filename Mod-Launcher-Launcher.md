@@ -1,4 +1,4 @@
-The mod launcher launcher (Yes, you read that right.) is a [Bash](https://www.gnu.org/software/bash/) script that launches the mod launcher. To be clear:
+The [mod launcher launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hit-and-run-mod-launcher-linux-launcher/blob/master/lucas-simpsons-hit-and-run-mod-launcher.sh) (Yes, you read that right.) is a [Bash](https://www.gnu.org/software/bash/) script that launches the mod launcher. To be clear:
 - The **mod launcher** is the Windows application used for launching Hit & Run mods.
 - The **mod launcher launcher** is the Bash script detailed in this document used for launching the mod launcher. This is also referred to as "the script" in this document.
 
