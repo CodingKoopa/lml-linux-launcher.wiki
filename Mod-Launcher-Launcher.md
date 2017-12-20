@@ -9,12 +9,12 @@ However, although this is how things work internally, as far as the end user is 
 ## Options
 The mod launcher launcher takes the following arguments:
 
-Flag | Description
----- | -----------
--h   | Show a help message and exit.
--i   | Reinitialize the data directory for the mod launcher, even if it already exists.
--o   | If initializing, overwrite the Wine prefix with a new one.
--s   | If initializing, overwrite existing symlinks in the original data directory without prompting.
+Flag   | Description
+------ | -----------
+`-h`   | Show a help message and exit.
+`-i`   | Reinitialize the data directory for the mod launcher, even if it already exists.
+`-o`   | If initializing, overwrite the Wine prefix with a new one.
+`-s`   | If initializing, overwrite existing symlinks in the original data directory without prompting.
 
 Additionally, if one or more mods or hacks are passed to the script, they will be added to the mod launcher arguments and show up in the mod listing.
 
