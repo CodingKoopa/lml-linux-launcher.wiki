@@ -1,7 +1,7 @@
 The [mod launcher launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hit-and-run-mod-launcher-linux-launcher/blob/master/lucas-simpsons-hit-and-run-mod-launcher.sh) (Yes, you read that right.) is a [Bash](https://www.gnu.org/software/bash/) script that launches the mod launcher, *Lucas' Simpsons Hit & Run Mod Launcher*. After the script has been [initialized](#first-time-initialization), and any time the script is executed after that, the mod launcher will be started as expected. The first time you use the mod launcher since rebooting will take longer than usual to startup. This is something that happens on Windows too, and is a result of the mod launcher scanning the [mod directory](#mod-directory).
 
 To be clear:
-- The **mod launcher** is the Windows application used for launching Hit & Run mods.
+- The **mod launcher** is the Windows program used for launching Hit & Run mods.
 - The **mod launcher launcher** is the Bash script detailed in this document used for launching the mod launcher. This is also referred to as "the script" in this document.
 
 However, although this is how things work internally, as far as the end user is concerned, this script *is* the mod launcher. This is done for better integration with the Linux desktop, so that this is less of a Bash script launching Wine, and more of an ordinary application like any other native Linux app.
