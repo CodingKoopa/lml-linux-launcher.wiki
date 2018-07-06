@@ -7,7 +7,7 @@ $ wrestool -x -n 32512 lucas-simpsons-hit-and-run-mod-launcher-linux.exe > lucas
 ```
 - Convert the `ICO` to a set of `PNG`s using `convert` from ImageMagick: 
 ```sh
-convert lucas-simpsons-hit-and-run-mod-launcher-linux.ico lucas-simpsons-hit-and-run-mod-launcher-linux.png
+$ convert lucas-simpsons-hit-and-run-mod-launcher-linux.ico lucas-simpsons-hit-and-run-mod-launcher-linux.png
 ```
 
 Getting the game launcher's icons is a bit different. The icon bundled with the game's `EXE` is low quality, so a high quality recreation by [Lucas Cardellini](https://donutteam.com/forum/profile/lucasc190/) is used. The recreation is 256x256 pixels, and can be resized to the sizes that the mod launcher uses with this Bash code:
