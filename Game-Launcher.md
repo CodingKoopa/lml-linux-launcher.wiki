@@ -1,7 +1,7 @@
 The [game launcher](https://github.com/TheKoopaKingdom/lucas-simpsons-hit-and-run-mod-launcher-linux-launcher/blob/master/the-simpsons-hit-and-run.sh) is a [Bash](https://www.gnu.org/software/bash/) script that launches the game itself, *The Simpsons Hit & Run*. Assuming the [working-directory](#working-directories) is properly configured, executing this script will start the game in its directory. If not, a Zenity dialog will tell you to setup your working directory.
 
 ## Options
-The mod launcher launcher takes the following arguments:
+The game launcher takes the following arguments:
 
 Flag | Description
 ---- | -----------
