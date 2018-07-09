@@ -41,7 +41,7 @@ The screenshot directory `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher
 The Wine directory `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher/wine/` is where the mod launcher launcher keeps the [Wine prefix](https://wiki.winehq.org/FAQ#Wineprefixes) for the mod launcher. This is exclusive to the Linux launcher.
 
 ## First Time Initialization
-If the mod script's [working directory](#working-directory) does not exist, or the `-i` flag was passed, the script will enter first time initialization. This procedure follows these steps:
+If the script's [working directory](#working-directory) does not exist, or the `-i` flag was passed, the script will enter first time initialization. This procedure follows these steps:
 <ol>
 <li>
 The <a href="#working-directory">working directory</a> structure is built.
