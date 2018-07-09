@@ -6,7 +6,7 @@ The game launcher takes the following arguments:
 Flag | Description
 ---- | -----------
 `-h` | Show a help message and exit.
-`-i` | Print the path of the game working directory used and exits.
+`-p` | Print the path of the game working directory used and exits.
 
 ## Working Directories
 The game script will look in two places for the game, in this order:
