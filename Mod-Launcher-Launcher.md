@@ -15,6 +15,7 @@ Flag | Description
 `-i` | Reinitialize the data directory for the mod launcher, even if it already exists.
 `-o` | If initializing, overwrite the Wine prefix with a new one.
 `-s` | If initializing, overwrite existing symlinks in the original data directory without prompting.
+`-r` | Set the mod launcher game executable path registry key, even if it looks to be already set.
 
 Additionally, if one or more mods or hacks are passed to the script, they will be added to the mod launcher arguments and show up in the mod listing.
 
