@@ -38,7 +38,7 @@ The save directory `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher/saves
 The screenshot directory `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher/screenshots/` is where the mod launcher saves ingame screenshots taken. This is symlinked to from the original mod launcher screenshot directory, `~/Documents/My Games/Lucas' Simpsons Hit & Run Mod Launcher/Screenshots/`.
 
 ### Wine Directory
-The Wine directory `~/.local/share/lucas-simpsons-hit-and-run-mod-launcher/wine/` is where the mod launcher launcher keeps the [Wine prefix](https://wiki.winehq.org/FAQ#Wineprefixes) for the mod launcher. This is exclusive to the Linux launcher.
+The Wine directory `~/.local/share/wineprefixes/lucas-simpsons-hit-and-run-mod-launcher/` is where the mod launcher launcher keeps the [Wine prefix](https://wiki.winehq.org/FAQ#Wineprefixes) for the mod launcher. This is exclusive to the Linux launcher. The `~/.local/share/wineprefixes/` path is a convention started by [`winetricks`](https://github.com/Winetricks/winetricks).
 
 ## First Time Initialization
 If the script's [working directory](#working-directory) does not exist, or the `-i` flag was passed, the script will enter first time initialization. This procedure follows these steps:
